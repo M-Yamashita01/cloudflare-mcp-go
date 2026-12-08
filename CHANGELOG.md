@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/M-Yamashita01/cloudflare-mcp-go/compare/v0.3.0...v0.3.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/modelcontextprotocol/go-sdk to v1.9.0 ([92f7884](https://github.com/M-Yamashita01/cloudflare-mcp-go/commit/92f78843aef524210d26c90297d71120cfcdb660))
+* **deps:** update module github.com/modelcontextprotocol/go-sdk to v1.9.0 ([a3f7219](https://github.com/M-Yamashita01/cloudflare-mcp-go/commit/a3f72196a3b7865ed7e8b8c0d09f555a008b4817))
+
 ## [0.3.0](https://github.com/M-Yamashita01/cloudflare-mcp-go/compare/v0.2.0...v0.3.0) (2026-10-10)
 
 
